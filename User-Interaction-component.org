@@ -16,5 +16,6 @@ Pictures for the story here
 
 #Explanation of the GUI concept, using sketches and diagrams
 -always two (max three) choices
+-nearest feature selection
 
 Screenshots of the actual GUI and application window in its various states, to demonstrate specific features
