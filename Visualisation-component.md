@@ -1,4 +1,4 @@
-
+The data is mainly visualised in two ways: maps and tables. Additionally, sometimes plain text, a 
 
 
 Describe the rationale behind the choice of visualisation techniques for the given scenario.
