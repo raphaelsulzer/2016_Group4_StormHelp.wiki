@@ -1,3 +1,6 @@
+
+
+
 Describe the rationale behind the choice of visualisation techniques for the given scenario.
 
 Describe in specific terms the visualisation component of the SDSS:
