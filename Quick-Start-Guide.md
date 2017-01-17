@@ -9,12 +9,13 @@ You can find the plugin by typing the name Storm Help.
 
 **3. Start plugin**
 
-The plugin should now appear in QGIS. You can start it by clicking on this button: ![](https://picload.org/image/rorigrdo/blo.png)
+![](https://picload.org/image/rorigrdo/blo.png)
+The plugin should now appear in QGIS. You can start it by clicking on the button showed above.
 Now the plugin is ready to use.
 
 **4. Use plugin**
 
-The plugin can be used as a single application. The only thing that the regular QGIS canvas still provides are some informative messages. If you e.g. want to calculate a route to the nearest hospital you need to do the following.
+The plugin can be used as a stand-alone application. The only thing that the regular QGIS canvas still provides are some informative messages. If you e.g. want to calculate a route to the nearest hospital you need to do the following.
 - click "I need help"
 - you can now choose your own location or use the given location
 - click "continue"
