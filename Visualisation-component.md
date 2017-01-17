@@ -16,4 +16,4 @@ A generated route is visualised by a blue buffer. Due to the fact that a route i
 
 ![](https://picload.org/image/rorigrgr/blo.png)
 
-The user interface is kept in a simple design with as little distractions as possible.
+The user interface is kept in a simple design with as little distractions as possible. However, in the current implementation the layout might change due to different operating systems or screen resolutions.
