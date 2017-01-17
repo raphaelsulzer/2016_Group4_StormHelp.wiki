@@ -1,4 +1,4 @@
-In a storm struck city many problems can occur. Roads can be blocked by broken trees and branches. There are damaged cars and houses. People are either in need of help, to leave their damaged or unsafe house, or they are willing to help their fellow citizens.
+
 
 
 
