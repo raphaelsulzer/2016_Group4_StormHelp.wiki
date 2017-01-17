@@ -1,14 +1,3 @@
+![](https://picload.org/image/rorigriw/blo.png)
 
-
-
-
-Describe the rationale behind the choice of data for the given scenario.
-
-Describe in specific terms the data component of the SDSS:
-
-type of data used
-input format
-data (structure) requirements
-output format
-functions created for data handling
-other packages and functions used for data handling (if any)
+The UML diagram above shows the basic types of data that is used by the application. The data is provided by the application itself or in the case of blockings and emergencies user generated data. The user generated data is also used by the application, e.g. when calculating a route. Routes are personal output of the application that is not saved. The data could also be used as an output of the application for outside use. Not all the attributes of the different objects are used by the current implementation, but some can be useful for additional features in the future. 
