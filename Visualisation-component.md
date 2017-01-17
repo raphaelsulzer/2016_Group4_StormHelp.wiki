@@ -1,9 +1,20 @@
-The data is mainly visualised in two ways: maps and tables. The map shows all the permanent data. It includes a basemap of the area, a heatmap visualising possible dangerous areas with a large amount of trees, a road network and the point layers of the obstacles, emergencies, hospitals and storm shelters. Because of the small screen of a mobile application there is no overview of all the layers or legend included. This means the visualised data has to be self-explanatory in a way. When starting up the application a message informs the user about the danger of red marked areas visualised by the heatmap. The point layers are connected to the user interface by using the same symbols in map and GUI. 
+The data is mainly visualised in two ways: maps and tables. The map shows all the permanent data. It includes a basemap of the area, a heatmap visualising possible dangerous areas with a large amount of trees, a road network and the point layers of the obstacles, emergencies, hospitals and storm shelters. Because of the small screen of a mobile application there is no overview of all the layers or a legend included. This means the visualised data has to be self-explanatory. When starting up the application a message informs the user about the danger of red marked areas visualised by the heatmap. The current locations is visualised with a yellow dot, that is consistent through the application. Additionally, a yellow label explains the location.
 
+![](https://picload.org/image/rorcwpiw/blo.png)
+
+The point layers are connected to the user interface by using the same symbols in map and GUI. Again, colours are consistently used through the whole application, even when adding new features. This provides a clearly visible distinction between the features at every state of the application.
+
+![](https://picload.org/image/rorcwpig/blo.png)
+
+Furthermore, the point layers are visualised in tables to provide a quick overview of a specific type of a point of interest. The tables shows the important information of the features in big rows. The features are ordered according to the distance from the current location. 
 
 
 
 Describe the rationale behind the choice of visualisation techniques for the given scenario.
+
+User interface is kept simple with no distractions.
+
+
 
 Describe in specific terms the visualisation component of the SDSS:
 
