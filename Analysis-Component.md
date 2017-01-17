@@ -1,16 +1,2 @@
-
-
-
-
-Describe the rationale behind the choice of analysis methods for the given scenario.
-
-Describe in specific terms the analysis component of the SDSS:
-
-analysis workflow from input to output
-spatial analysis algorithms used
-functions created for data analysis
-other packages and functions used for data analysis (if any)
-
-Put in your current location, your means of transport and the desired type of your safeplace, e.g. a storm shelter or a hospital. The plugin will give you a route to the closest safeplace.
-
-The choice of the current location is supported with the nearest feature plugin (http://www.lutraconsulting.co.uk/blog/2014/10/17/getting-started-writing-qgis-python-plugins/). The route will be calculated with the A* algorithm considering obstacles.
+The main functionality of the application is the calculation of a route to near points of interest or a user specified destination. 
+The starting point of the route is the users location. The location is chosen randomly at the start of the application and can be changed by the user. The user can specify a close point of interest. Different points of interest are visualised in different tables, sorted according to the (euclidean) distance of the current location to the point of interest. The distance is provided in the table. Users can also specify a specific street by searching the road layer for a street name. Additionally, the user can click on the map to choose a destination. By doing this the nearest road is automatically select from the road network. This is done with a nearest feature algorithm that was implemented based on [http://www.lutraconsulting.co.uk/blog/2014/10/17/getting-started-writing-qgis-python-plugins/](this) tutorial. The same is done when the user selects a road to report it as blocked. The route is calculated with the Dijkstra algorithm that is based on the road network. If a road is blocked it is simply removed from the network. The routing function also provides the distance of the route by simply taking the length of the line that represents the route.
