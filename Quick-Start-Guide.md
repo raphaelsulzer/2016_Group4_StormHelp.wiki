@@ -7,9 +7,8 @@
 You can find the plugin by typing the name Storm Help.
 
 
-**3. Start plugin**
+**3. Start plugin** ![](https://picload.org/image/rorigrdo/blo.png)
 
-![](https://picload.org/image/rorigrdo/blo.png)
 The plugin should now appear in QGIS. You can start it by clicking on the button showed above.
 Now the plugin is ready to use.
 
