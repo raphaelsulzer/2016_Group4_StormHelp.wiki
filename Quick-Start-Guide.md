@@ -1,10 +1,14 @@
+**0. Download the plugin**
+Download the StormHelp.zip from the latest release of the plugin [https://github.com/muha321/2016_Group4_StormHelp/releases](here)
+
 **1. Add plugin to the plugin folder of QGIS**
+Unpack the zip file to the plugin directory of your QGIS installation.
 
 
-
-**2. Activate plugin in the plugin manager**
-
-You can find the plugin by typing the name Storm Help.
+**2. Activate plugin**
+Now open QGIS and go to the plugin manager.
+![](https://picload.org/image/roriloro/blo.png)
+You can find the plugin by typing the name Storm Help into the search.
 
 
 **3. Start plugin** ![](https://picload.org/image/rorigrdo/blo.png)
@@ -30,6 +34,6 @@ Interactions with the map are limited to panning, zooming and clicking (on reque
 
 ![](https://picload.org/image/rorigrol/blo.png)
 
-Sometimes you have to be patient with the response of the plugin. If you are not getting a result for a longer time try going back to the home screen, or eventually restart the plugin.
+Sometimes you have to be patient with the response of the plugin. If you are not getting a result after some seconds try going back to the home screen, or eventually restart the plugin.
 
 
