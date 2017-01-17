@@ -3,10 +3,13 @@
 Download the StormHelp.zip from the latest release of the plugin [https://github.com/muha321/2016_Group4_StormHelp/releases](here)
 
 **1. Add plugin to the plugin folder of QGIS**
+
 Unpack the zip file to the plugin directory of your QGIS installation.
 
 
+
 **2. Activate plugin**
+
 Now open QGIS and go to the plugin manager.
 ![](https://picload.org/image/roriloro/blo.png)
 You can find the plugin by typing the name Storm Help into the search.
