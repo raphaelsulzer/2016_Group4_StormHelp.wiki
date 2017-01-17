@@ -12,7 +12,7 @@ Furthermore, the point layers are visualised in tables to provide a quick overvi
 
 ![](https://picload.org/image/roriggci/blo.png)
 
-A generated route is visualised by a blue buffer. Besides the information that the map provides about the course of the route a label with approximate time and length of the route is shown. This is important information for the user, before he would start a journey.
+A generated route is visualised by a blue buffer. Due to the fact that a route is always calculated from and to the centroid of a road (see analysis component) it can sometimes occur that there is gap between the location/destination point and start/end point of the route. In future implementations this should be fixed in the analysis component. Still existing gaps can then be closed, e.g. by a dotted line. Besides the information that the map provides about the course of the route a label with approximate time and length of the route is shown. This is important information for the user, before he would start a journey.
 
 ![](https://picload.org/image/rorigrgr/blo.png)
 
