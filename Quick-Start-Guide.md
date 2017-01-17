@@ -1,6 +1,6 @@
 **0. Download the plugin**
 
-Download the latest release of the StormHelp.zip [here](https://github.com/muha321/2016_Group4_StormHelp/releases)
+Download the latest release of StormHelp.zip [here](https://github.com/muha321/2016_Group4_StormHelp/releases)
 
 **1. Add plugin to the plugin folder of QGIS**
 
